@@ -3,42 +3,42 @@
 ## Datos del estudiante
 
 - **Nombre y apellido:** Felipe Calcagno
-- **Curso:** \[5to A\]
-- **Materia:** \[Desarrollo de soluciones informaticas+\]
+- **Curso:** 5to A
+- **Materia:** Desarrollo de soluciones informaticas
 
 ---
 
 ## Parte A - Investigación
 
-**1\. ¿Qué es la seguridad informática y cuál es su importancia?**
+**1. ¿Qué es la seguridad informática y cuál es su importancia?**
 
 La seguridad informática es el conjunto de medidas que sirven para proteger computadoras, redes y datos. Es importante porque evita el robo de información, los virus y los accesos no autorizados.
 
-**2\. ¿Qué significan los principios de confidencialidad, integridad y disponibilidad?**
+**2. ¿Qué significan los principios de confidencialidad, integridad y disponibilidad?**
 
 La confidencialidad significa que solo las personas autorizadas pueden acceder a la información. La integridad evita que los datos sean modificados incorrectamente y la disponibilidad permite acceder a ellos cuando sea necesario.
 
-**3\. ¿Cuál es la diferencia entre virus, malware y ransomware?**
+**3. ¿Cuál es la diferencia entre virus, malware y ransomware?**
 
 Un virus es un programa que puede infectar archivos y dañar una computadora. Malware es el nombre general de los programas maliciosos, mientras que ransomware es un tipo de malware que bloquea archivos y pide dinero para recuperarlos.
 
-**4\. ¿Qué es el phishing? ¿Cómo podemos reconocerlo?**
+**4. ¿Qué es el phishing? ¿Cómo podemos reconocerlo?**
 
 El phishing es un engaño que busca robar información personal mediante correos o mensajes falsos. Podemos reconocerlo cuando contiene enlaces sospechosos, errores de escritura o solicita contraseñas y datos personales.
 
-**5\. ¿Qué es la ingeniería social?**
+**5. ¿Qué es la ingeniería social?**
 
 Es una técnica que utilizan los delincuentes para engañar a las personas y conseguir información privada. Por ejemplo, pueden hacerse pasar por alguien conocido para pedir una contraseña o dinero.
 
-**6\. ¿Qué características debe tener una contraseña segura?**
+**6. ¿Qué características debe tener una contraseña segura?**
 
 Una contraseña segura debe ser larga y combinar letras mayúsculas, minúsculas, números y símbolos. También debe ser difícil de adivinar y diferente para cada cuenta.
 
-**7\. ¿Qué diferencia existe entre un hacker White Hat y un Black Hat?**
+**7. ¿Qué diferencia existe entre un hacker White Hat y un Black Hat?**
 
 Un hacker White Hat utiliza sus conocimientos para encontrar errores y mejorar la seguridad de los sistemas con autorización. En cambio, un Black Hat utiliza sus habilidades para ingresar ilegalmente, robar información o causar daños.
 
-**8\. ¿Por qué es importante realizar copias de seguridad?**
+**8. ¿Por qué es importante realizar copias de seguridad?**
 
 Las copias de seguridad permiten recuperar nuestros archivos si se pierden, se dañan o son atacados por virus. Así evitamos perder información importante.
 
@@ -100,7 +100,7 @@ Se deben utilizar antivirus actualizados, evitar descargar archivos sospechosos 
 4. **Wi-Fi inseguro:** puede permitir que personas desconocidas accedan a la red.
 5. **Robo de información personal:** los datos de los estudiantes pueden quedar expuestos.
 
-### 2\. Una medida preventiva para cada riesgo
+### 2. Una medida preventiva para cada riesgo
 
 1. Instalar y mantener actualizado un antivirus.
 2. Crear contraseñas largas y difíciles de adivinar.
@@ -108,11 +108,11 @@ Se deben utilizar antivirus actualizados, evitar descargar archivos sospechosos 
 4. Proteger la red Wi-Fi con una contraseña segura.
 5. Guardar los datos personales en sistemas protegidos y permitir el acceso solo a personas autorizadas.
 
-### 3\. ¿Cómo protegerían la información personal de los estudiantes?
+### 3. ¿Cómo protegerían la información personal de los estudiantes?
 
 Protegeríamos la información utilizando contraseñas seguras y limitando el acceso solamente a docentes y autoridades autorizadas. También evitaríamos compartir datos personales sin permiso y realizaríamos copias de seguridad para no perder información.
 
-### 4\. Cinco reglas de seguridad informática
+### 4. Cinco reglas de seguridad informática
 
 1. No compartir nuestras contraseñas con otras personas.
 2. No abrir enlaces o archivos de origen desconocido.
