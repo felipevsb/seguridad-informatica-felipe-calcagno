@@ -4,7 +4,7 @@
 
 - **Nombre y apellido:** Felipe Calcagno
 - **Curso:** 5to A
-- **Materia:** Desarrollo de soluciones informaticas
+- **Materia:** Desarrollo de soluciones informáticas
 
 ---
 
